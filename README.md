@@ -13,6 +13,7 @@ pip install git+https://github.com/tomyoshida/aramasa-colors.git
 ## Available colors
 ```python
 ('lapislazuli', 'tangerine', 'viridian', 'cosmos', 'ash', 'earth',  'ecru')
+```
 
 ![Available colors](aramasa.png)
 
@@ -32,5 +33,5 @@ plt.rcParams["axes.prop_cycle"] = cycler(color=plt.get_cmap('tab10').colors)
 
 # you can also change the color list for a single figure by
 plt.gca().set_prop_cycle(color=plt.get_cmap('aramasa').colors)
-
+```
 
