@@ -25,13 +25,16 @@ import aramasa_colors
 # directly specify a color name
 plt.plot( ..., color='cosmos' )
 
+# change the color list for a single figure by
+plt.gca().set_prop_cycle(color=plt.get_cmap('aramasa').colors)
+
 # change the default color list by
+from cycler import cycler
 plt.rcParams["axes.prop_cycle"] = cycler(color=plt.get_cmap('aramasa').colors)
 
 # recover the default color list by
 plt.rcParams["axes.prop_cycle"] = cycler(color=plt.get_cmap('tab10').colors)
-
-# you can also change the color list for a single figure by
-plt.gca().set_prop_cycle(color=plt.get_cmap('aramasa').colors)
 ```
 
+## Example
+![Example](plot.png)

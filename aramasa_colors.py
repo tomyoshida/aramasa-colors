@@ -2,7 +2,6 @@ import matplotlib as mpl
 import matplotlib.colors as mcolors
 from matplotlib.colors import ListedColormap, to_hex
 
-
 def rgb255(r, g, b):
     return (r / 255.0, g / 255.0, b / 255.0)
 
