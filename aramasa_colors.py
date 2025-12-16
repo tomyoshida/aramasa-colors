@@ -36,5 +36,5 @@ def register_aramasa_colormap():
     mpl.colormaps.register(cmap)
 
 
-print('Drink Aramasa and make figures!')
+print('The more Aramasa you drink, the cooler your figures become.')
 register_aramasa_colormap()
